@@ -1,0 +1,19 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import articleImagen from './imagen.png'
+import Image from 'next/image'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Jeshvan ',
+  description: ' ',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Mes de Jeshvan " />

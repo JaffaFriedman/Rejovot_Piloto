@@ -1,0 +1,38 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Rosh Hashaná – Renovación, Introspección y Nuevos Comienzos',
+  description:
+    'Rosh Hashaná es el inicio del año nuevo judío, un tiempo de renovación, reflexión profunda y apertura a nuevas posibilidades.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Rosh Hashaná" />
+
+# Rosh Hashaná – Renovación, Introspección y Nuevos Comienzos
+
+**Rosh Hashaná** marca el inicio del año nuevo judío y es uno de los momentos más significativos del calendario hebreo. Es un tiempo de profunda introspección, balance personal y apertura a la renovación. Durante estos días, se nos invita a reflexionar sobre el año que termina, a visualizar el ciclo que comienza y a sembrar intenciones para el futuro.
+
+## Temas centrales de Rosh Hashaná
+
+- **Renovación y nuevos comienzos:** Rosh Hashaná es una oportunidad para dejar atrás lo que ya no sirve y abrirse a nuevas posibilidades, con esperanza y determinación.
+- **Introspección y balance:** Es un tiempo para revisar nuestras acciones, relaciones y decisiones, buscando aprender de la experiencia y crecer a partir de ella.
+- **Conexión espiritual:** El sonido del shofar, las plegarias y los rituales nos ayudan a conectar con lo trascendente y a fortalecer nuestra relación con lo divino, con los demás y con nosotros mismos.
+
+## Prácticas sugeridas para Rosh Hashaná
+
+- **Escucha del shofar:** Participa en la ceremonia del shofar, permitiendo que su sonido despierte tu conciencia y te inspire a la transformación.
+- **Lleva registro:** Dedica tiempo a escribir sobre tus logros, desafíos y aprendizajes del año, y a establecer intenciones claras para el ciclo que comienza.
+- **Rituales de renovación:** Comparte comidas simbólicas, como la manzana con miel, y realiza actos de bondad para comenzar el año con dulzura y generosidad.
+
+> Rosh Hashaná nos recuerda que cada año es una nueva oportunidad para crecer, renovarnos y acercarnos a nuestra mejor versión. La introspección, la esperanza y la acción consciente son las llaves para un nuevo comienzo.

@@ -1,0 +1,39 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: '9 de Av – Duelo, Memoria y Esperanza',
+  description:
+    'El 9 de Av, Tishá BeAv, es el día de mayor duelo nacional en el calendario hebreo y una oportunidad para la reflexión profunda y la búsqueda de esperanza.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="9 de Av" />
+
+# 9 de Av – Duelo, Memoria y Esperanza
+
+El **9 de Av** (Tishá BeAv) es el día de mayor duelo y reflexión en el calendario hebreo. En esta fecha se conmemora la destrucción de los dos Templos de Jerusalén, así como otras tragedias en la historia del pueblo judío. Es un día de ayuno, introspección y conexión con el dolor colectivo, pero también de apertura a la esperanza y la reconstrucción.
+
+## Temas centrales del 9 de Av
+
+- **Duelo consciente:** Tishá BeAv invita a reconocer y honrar las pérdidas, tanto personales como colectivas, permitiendo que el dolor sea un espacio para la empatía y el aprendizaje.
+- **Memoria y pertenencia:** Recordar la historia fortalece el sentido de identidad y pertenencia, y nos conecta con las generaciones pasadas y futuras.
+- **Esperanza en la oscuridad:** La tradición enseña que incluso en el momento más oscuro comienza la posibilidad de la renovación y la redención.
+
+## Prácticas sugeridas para el 9 de Av
+
+- **Ayuno y recogimiento:** Participa en el ayuno y en la lectura de textos tradicionales como las Lamentaciones, permitiendo que el silencio y la quietud te conecten con la profundidad del día.
+- **Reflexión sobre la destrucción y la reconstrucción:** Piensa en áreas de tu vida o de la sociedad que necesitan ser sanadas o reconstruidas, y en cómo puedes contribuir a ese proceso.
+- **Actos de empatía y solidaridad:** Aprovecha este día para tender la mano a quienes atraviesan momentos difíciles, fortaleciendo la compasión y el sentido de comunidad.
+
+> El 9 de Av nos recuerda que el duelo y la esperanza pueden coexistir. Al honrar el dolor y abrirnos a la posibilidad de reconstrucción, sembramos las semillas de un futuro más consciente y compasivo.
+

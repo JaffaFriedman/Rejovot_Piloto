@@ -1,0 +1,38 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Shavuot – Sabiduría, Compromiso y Revelación',
+  description:
+    'Shavuot es la festividad de la entrega de la Torá, un tiempo para abrirse al aprendizaje, renovar compromisos y celebrar la conexión espiritual y comunitaria.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Shavuot" />
+
+# Shavuot – Sabiduría, Compromiso y Revelación
+
+**Shavuot** es la festividad que conmemora la entrega de la Torá en el monte Sinaí, un momento de revelación y conexión profunda con la sabiduría y los valores espirituales. Es un tiempo para abrirse al aprendizaje, renovar compromisos y fortalecer los lazos con la comunidad.
+
+## Temas centrales de Shavuot
+
+- **Revelación y aprendizaje:** Shavuot invita a recibir la sabiduría y a cultivar una actitud de apertura ante el conocimiento y el crecimiento personal.
+- **Compromiso renovado:** La entrega de la Torá simboliza la posibilidad de renovar nuestros compromisos con los valores, la espiritualidad y el propósito de vida.
+- **Conexión comunitaria:** La festividad resalta la importancia de la comunidad y el sentido de pertenencia, celebrando juntos la herencia espiritual y cultural.
+
+## Prácticas sugeridas para Shavuot
+
+- **Estudio nocturno (Tikun Leil Shavuot):** Participa en el estudio de textos durante la noche, abriéndote a nuevas ideas y perspectivas.
+- **Ritual de gratitud:** Reflexiona sobre los aprendizajes y bendiciones recibidas, cultivando una actitud de agradecimiento por la sabiduría y las oportunidades de crecimiento.
+- **Celebración comunitaria:** Comparte comidas lácteas y momentos de estudio o diálogo con familiares y amigos, fortaleciendo los lazos de unión y apoyo mutuo.
+
+> Shavuot nos recuerda que la sabiduría es un regalo y una responsabilidad. Al abrirnos al aprendizaje y al compromiso, creamos una vida más rica, consciente y conectada con los demás y con lo trascendente.

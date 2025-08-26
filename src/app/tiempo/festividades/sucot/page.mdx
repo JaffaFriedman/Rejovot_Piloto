@@ -1,0 +1,38 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Sucot – Alegría, Gratitud y Confianza',
+  description:
+    'Sucot es la festividad de la alegría, la gratitud por la abundancia y la confianza en la protección espiritual en el calendario hebreo.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Sucot" />
+
+# Sucot – Alegría, Gratitud y Confianza
+
+**Sucot** es la festividad de la alegría y la gratitud, celebrada durante siete días en los que se habita en la sucá, una cabaña temporal, recordando la protección divina durante el viaje por el desierto. Es un tiempo para conectar con la sencillez, la naturaleza y la confianza en la provisión espiritual.
+
+## Temas centrales de Sucot
+
+- **Alegría y celebración:** Sucot es conocida como “el tiempo de nuestra alegría”, invitando a celebrar la vida, la comunidad y los logros alcanzados.
+- **Gratitud por la abundancia:** Es una oportunidad para agradecer por la cosecha, la provisión y todas las bendiciones recibidas durante el año.
+- **Confianza y vulnerabilidad:** Al habitar en la sucá, recordamos la importancia de confiar en la protección y el cuidado, incluso en la fragilidad y la incertidumbre.
+
+## Prácticas sugeridas para Sucot
+
+- **Habitar la sucá:** Pasa tiempo en la sucá, compartiendo comidas, conversaciones y momentos de reflexión bajo el cielo abierto.
+- **Realizar la mitzvá de las Cuatro Especies:** el lulav (palmera), el hadás (mirto) y la aravá (sauce) atados juntos en una mano, y el etrog (cidro) sostenido en la otra – conectando con la naturaleza y la diversidad de la creación. Al unir y sacudir estas especies durante Sucot, celebramos la unidad del pueblo de Israel, recordando que cada persona aporta algo único, y expresamos nuestra gratitud por la abundancia y la vida renovada que Hashem nos concede.
+- **Invitar a otros (ushpizin):** Abre tu sucá y tu corazón para recibir a familiares, amigos y a quienes lo necesiten, fortaleciendo el sentido de comunidad y hospitalidad.
+
+> Sucot nos recuerda que la verdadera alegría y gratitud surgen al reconocer la abundancia en lo simple y al confiar en la protección y el cuidado, incluso en medio de la vulnerabilidad.

@@ -1,0 +1,38 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Lag BaOmer – Luz, Alegría y Superación',
+  description:
+    'Lag BaOmer es una festividad de celebración, aprendizaje y renovación de la esperanza en el calendario hebreo.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Lag BaOmer" />
+
+# Lag BaOmer – Luz, Alegría y Superación
+
+**Lag BaOmer** es el día 33 de la cuenta del Omer y marca una pausa alegre en un período tradicionalmente asociado a la introspección y el duelo. Es una festividad que celebra la luz, la superación de dificultades y la importancia del aprendizaje y la comunidad. Se asocia con la vida y enseñanzas de Rabí Shimón bar Yojai y la revelación de la dimensión mística de la Torá.
+
+## Temas centrales de Lag BaOmer
+
+- **Luz y revelación:** Lag BaOmer simboliza la capacidad de encontrar claridad y sentido incluso en tiempos de oscuridad o incertidumbre.
+- **Alegría y celebración:** Es un día para dejar atrás la tristeza, celebrar la vida y compartir momentos de alegría con otros, tradicionalmente alrededor de fogatas y actividades al aire libre.
+- **Superación y resiliencia:** La festividad recuerda la importancia de perseverar ante los desafíos y de transformar la dificultad en crecimiento personal y colectivo.
+
+## Prácticas sugeridas para Lag BaOmer
+
+- **Encender una fogata:** Participa en una fogata o enciende una vela, reflexionando sobre la luz que puedes aportar a tu entorno y a tu propio camino.
+- **Celebrar en comunidad:** Reúnete con amigos o familiares, compartiendo juegos, música y comida en un ambiente de alegría y unión.
+- **Aprendizaje y crecimiento:** Dedica tiempo a estudiar o reflexionar sobre enseñanzas que te inspiren a crecer y a profundizar en tu camino personal.
+
+> Lag BaOmer nos recuerda que, incluso en medio de procesos difíciles, siempre hay espacio para la luz, la alegría y la renovación. Celebrar la vida y el aprendizaje nos fortalece y nos conecta con nuestra capacidad de superación.

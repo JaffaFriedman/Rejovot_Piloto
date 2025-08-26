@@ -1,0 +1,40 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Tevet – Reflexión, Fortaleza y Claridad Interior',
+  description:
+    'Tevet es el mes de la introspección profunda, la búsqueda de fortaleza y la clarificación de intenciones en el calendario hebreo.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Tevet" />
+[Revisa el significado profundo del mes ➜](./tevet/detalle)
+
+# Tevet – Reflexión, Fortaleza y Claridad Interior
+
+Tevet es un mes de **introspección** y recogimiento, ubicado en pleno invierno, cuando las noches son largas y el clima invita a mirar hacia adentro. En el calendario hebreo, Tevet incluye el ayuno del 10 de Tevet, un día de reflexión y memoria colectiva, que nos impulsa a fortalecer nuestra resiliencia y a clarificar nuestras intenciones para los meses venideros.
+
+## Temas centrales de Tevet
+
+- **Reflexión profunda:** Tevet es propicio para examinar el estado de nuestro corazón y mente, identificar desafíos internos y reconocer áreas que necesitan atención o cambio.
+- **Fortaleza interior:** Este mes nos recuerda la importancia de la resiliencia y la capacidad de mantenernos firmes incluso en tiempos de oscuridad o dificultad.
+- **Claridad de propósito:** El recogimiento de Tevet puede ayudarnos a redefinir nuestras prioridades y a establecer intenciones claras para el futuro.
+
+## Prácticas sugeridas para Tevet
+
+- **Lleva un diario de introspección:** Dedica tiempo a escribir sobre tus pensamientos y emociones, permitiéndote explorar con honestidad lo que emerge en tu interior.
+- **Actos de resiliencia:** Reconoce situaciones difíciles que has superado y celebra tu fortaleza. Identifica recursos internos que te ayudan a mantenerte en pie.
+- **Clarificación de intenciones:** Revisa tus metas y propósitos, ajustando lo que sea necesario para alinearte con tus valores más profundos.
+
+> Tevet nos enseña que la claridad y la fortaleza nacen del silencio y la reflexión. Al abrazar la quietud y la introspección, creamos un espacio fértil para el crecimiento y la renovación interior.
+

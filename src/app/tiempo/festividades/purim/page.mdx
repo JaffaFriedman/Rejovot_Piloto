@@ -1,0 +1,38 @@
+import { ArticleLayout } from '@/components/ArticleLayout'
+import Image from 'next/image'
+import articleImagen from './imagen.png'
+
+export const article = {
+  author: 'Jaffa Friedman',
+  date: '2025-06-17',
+  title: 'Purim – Alegría, Autenticidad y Transformación',
+  description:
+    'Purim es la festividad de la alegría, la autenticidad y la capacidad de transformar la adversidad en celebración en el calendario hebreo.',
+}
+
+export const metadata = {
+  title: article.title,
+  description: article.description,
+}
+
+export default (props) => <ArticleLayout article={article} {...props} />
+
+<Image src={articleImagen}  width="350" alt="Purim" />
+
+# Purim – Alegría, Autenticidad y Transformación
+
+**Purim** es una de las festividades más alegres y coloridas del calendario hebreo. Conmemora la salvación del pueblo judío relatada en el Libro de Ester y celebra la capacidad de transformar la adversidad en motivo de celebración. Es un tiempo para abrazar la alegría, la autenticidad y la creatividad.
+
+## Temas centrales de Purim
+
+- **Alegría y celebración:** Purim invita a elevar el espíritu, celebrar la vida y compartir momentos de felicidad con los demás, recordando que la alegría puede ser fuente de fortaleza y resiliencia.
+- **Autenticidad y juego:** A través de disfraces y máscaras, la festividad nos anima a explorar diferentes facetas de nuestra personalidad y a expresar quiénes somos, soltando juicios y expectativas.
+- **Transformación de la adversidad:** La historia de Purim enseña que incluso en situaciones difíciles es posible encontrar oportunidades para el crecimiento y la superación.
+
+## Prácticas sugeridas para Purim
+
+- **Lectura de la Meguilá:** Participa en la lectura del Libro de Ester, conectando con la historia y sus enseñanzas de coraje y esperanza.
+- **Disfraces y creatividad:** Permítete jugar, disfrazarte y explorar tu creatividad, soltando el perfeccionismo y el juicio para abrirte a la espontaneidad y la diversión.
+- **Actos de bondad y generosidad:** Comparte regalos (mishloaj manot) y ayuda a quienes lo necesitan, expandiendo la alegría y el sentido de comunidad.
+
+> Purim nos recuerda que la alegría y la autenticidad son fuerzas transformadoras. Al permitirnos celebrar, jugar y compartir, cultivamos una vida más plena, resiliente y conectada con nuestra esencia.
